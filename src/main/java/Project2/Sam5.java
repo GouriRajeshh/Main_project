@@ -18,7 +18,7 @@ public class Sam5 {
 		PageFactory.initElements(driver, this);
 		}
 	
-	public void text() {
+	public void text(String text) {
 		search.submit();
 	}
 	
